@@ -10,6 +10,8 @@ play/pause in the picture-in-picture window, and headset buttons went to another
 It happens when one player with `showNowPlayingNotification = true` is released at about the moment
 another one registers with `ExpoVideoPlaybackService`.
 
+Reported as https://github.com/expo/expo/issues/56122.
+
 ## Run it
 
 ```sh
